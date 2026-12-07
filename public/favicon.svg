@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mcShieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="60%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="mcPulseGrad" x1="14" y1="32" x2="50" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCFBF1" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#99F6E4" />
+    </linearGradient>
+  </defs>
+  <!-- Outer clinical shield -->
+  <path
+    d="M32 4L10 13.2V29.5C10 44.3 19.4 56.6 32 60C44.6 56.6 54 44.3 54 29.5V13.2L32 4Z"
+    fill="url(#mcShieldGrad)"
+  />
+  <!-- Subtle inner border -->
+  <path
+    d="M32 7.5L13.5 15.3V29.5C13.5 42.3 21.4 52.9 32 56.1C42.6 52.9 50.5 42.3 50.5 29.5V15.3L32 7.5Z"
+    stroke="rgba(255,255,255,0.22)"
+    stroke-width="1.5"
+  />
+  <!-- Medical cross watermark -->
+  <rect x="28" y="16" width="8" height="28" rx="3" fill="rgba(255,255,255,0.22)" />
+  <rect x="18" y="26" width="28" height="8" rx="3" fill="rgba(255,255,255,0.22)" />
+  <!-- Crisp ECG heartbeat pulse wave -->
+  <path
+    d="M15 31.5H23.5L27 22.5L32.5 42L37.5 26.5L40.5 31.5H49"
+    stroke="url(#mcPulseGrad)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Smart care spark node -->
+  <circle cx="49" cy="18" r="4" fill="#5EEAD4" />
+</svg>
